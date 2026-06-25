@@ -1,0 +1,8 @@
+{
+  "name": "sir1",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node ai-summariser/index.js"
+  }
+}
